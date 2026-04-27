@@ -3,13 +3,13 @@
     <item
         android:id="@+id/nav_home"
         android:icon="@drawable/ic_home"
-        android:title="Home" />
+        android:title="@string/beranda" />
     <item
         android:id="@+id/nav_service"
         android:icon="@drawable/ic_service"
-        android:title="Service" />
+        android:title="@string/layanan" />
     <item
         android:id="@+id/nav_profile"
         android:icon="@drawable/ic_profil"
-        android:title="Profil" />
+        android:title="@string/profil" />
 </menu>
