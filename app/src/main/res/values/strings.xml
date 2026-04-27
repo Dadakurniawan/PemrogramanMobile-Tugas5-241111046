@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">TugasMandiri</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="beranda">Beranda</string>
+    <string name="layanan">Layanan</string>
+    <string name="profil">Profil</string>
+    <string name="selamat_datang">Selamat Datang</string>
+    <string name="masukan_password">Masukan Password</string>
+    <string name="masukkan_username">Masukkan Username</string>
+    <string name="login">LOGIN</string>
+    <string name="registrasi">REGISTRASI</string>
 </resources>
